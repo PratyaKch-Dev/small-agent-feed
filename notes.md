@@ -1,3 +1,3 @@
-New: one command installs Small Agent and runs a first test on a new Mac.
-The installer checks every downloaded file before it installs.
-Faster and steadier test runs since 0.22.61.
+New: iPhone runs are much faster to start (the quick app reset works again).
+A failed case now says why in one plain line.
+Fixed: some commands did nothing from folders with spaces or links.
