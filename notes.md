@@ -1,3 +1,5 @@
-New: iPhone runs are much faster to start (the quick app reset works again).
-A failed case now says why in one plain line.
-Fixed: some commands did nothing from folders with spaces or links.
+Recording no longer loses the first 10 seconds.
+TestFlight profile names are clearer.
+The blocker message now names the setting to use when engines differ.
+The install guide points new users to the release repo.
+Internal factory tools updated.
